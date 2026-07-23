@@ -1,0 +1,19 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Runtime outputs
+Output/
+
+# OS
+.DS_Store
+
+# Local raw request / scratch notes (may contain secrets)
+RawRequest.txt

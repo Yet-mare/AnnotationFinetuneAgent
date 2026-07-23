@@ -1,0 +1,24 @@
+{
+  "folders": [
+    {
+      "name": "AnnotationFinetuneAgent",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": ["tests"],
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/*.egg-info": true
+    },
+    "chat.tools.terminal.autoApprove": {
+      "pip": true,
+      "/^D=\"/cosmos/local/Bling/KED/GTX/GTX_batch7_selected_for_dino_training_doclaynet1024size/Paddle/jsons_ppstructureV2\"; f=\\$\\(ls \"\\$D\" \\| head -1\\); echo \"FILE: \\$f\"; python3 -c \"import json,sys; d=json\\.load\\(open\\(sys\\.argv\\[1\\]\\)\\); print\\('keys:',list\\(d\\.keys\\(\\)\\)\\); b=d\\.get\\('boxes',\\[\\]\\); print\\('nboxes',len\\(b\\)\\); print\\('sample',json\\.dumps\\(b\\[:3\\],ensure_ascii=False\\)\\[:800\\]\\)\" \"\\$D/\\$f\"$/": {
+        "approve": true,
+        "matchCommandLine": true
+      }
+    }
+  }
+}
